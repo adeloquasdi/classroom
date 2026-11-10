@@ -24,5 +24,6 @@ body:
         - lab8
         - slices
         - summarize
+        - webscraper
     validations:
       required: true
