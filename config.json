@@ -43,6 +43,10 @@
         "summarize": {
           "template": "ds1043-summarize",
           "available_from": "2026-11-03T07:00:00-05:00"
+        },
+        "webscraper": {
+          "template": "ds1043-webscraper",
+          "available_from": "2026-11-10T07:00:00-05:00"
         }
       },
       "student_repo_pattern": "{course}-{semester}-{assignment}-{username}"
