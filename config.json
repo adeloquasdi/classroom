@@ -51,6 +51,10 @@
         "lab9": {
           "template": "ds1043-lab9",
           "available_from": "2026-11-17T07:00:00-05:00"
+        },
+        "laba": {
+          "template": "ds1043-laba",
+          "available_from": "2026-12-01T07:00:00-05:00"
         }
       },
       "student_repo_pattern": "{course}-{semester}-{assignment}-{username}"
